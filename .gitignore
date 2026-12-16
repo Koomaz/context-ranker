@@ -4,7 +4,8 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 /data/
-/work*/
+/work/
+/work-*/
 /artifacts/*
 !/artifacts/README.md
 /answer.csv

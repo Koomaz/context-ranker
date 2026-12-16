@@ -64,7 +64,9 @@ python -m pip install -r requirements-gpu.txt
 
 ### Инференс с готовыми весами
 
-Распакуйте пакет весов в `artifacts/published/`. Команда скачает базовые модели, оценит исходные диалоги и соберёт CSV. [Пакет весов](artifacts/README.md) · [Ноутбук для Kaggle](notebooks/inference.ipynb)
+Скачайте четыре ZIP-архива из [релиза v1.0.0](https://github.com/Koomaz/context-ranker/releases/tag/v1.0.0) и распакуйте их в одну папку `artifacts/published/`. Файл `manifest.json` должен лежать прямо в ней. [Инструкция по загрузке и распаковке](artifacts/README.md) · [Ноутбук для Kaggle](notebooks/inference.ipynb)
+
+Команда проверит файлы по манифесту, скачает базовые модели, обработает диалоги и соберёт CSV.
 
 ```bash
 python -m scripts.pipeline infer --data data --artifacts artifacts/published --work work-infer --output answer.csv
