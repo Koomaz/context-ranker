@@ -1,0 +1,14 @@
+{
+  "max_new_tokens": 40,
+  "dropout": 0.05,
+  "learning_rate": 0.0001,
+  "epochs": 1,
+  "optimizer": "adamw_bnb_8bit",
+  "save_steps": 200,
+  "seed": 42,
+  "rank": 32,
+  "alpha": 64,
+  "batch_size": 2,
+  "gradient_accumulation_steps": 4,
+  "max_length": 1536
+}

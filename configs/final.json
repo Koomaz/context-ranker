@@ -1,0 +1,21 @@
+{
+  "base_cutoff": -0.378043613406841,
+  "base_c": 0.05,
+  "both_guard_cutoff": 1.15,
+  "both_guard_c": 0.08,
+  "reference_sha256": "4ff57606aa6b6486c4ad8719b4f6a347d415a93d182123ec37855ee900e1effe",
+  "models": {
+    "roberta": {
+      "model_id": "ai-forever/ruRoberta-large",
+      "revision": "5192d064ca6ac67c14c40e017ce41612e010f05f",
+      "pad": 0,
+      "position_padding_idx": 1,
+      "length": 512,
+      "batch": 8,
+      "selected_epochs": {
+        "qa": 4,
+        "rank": 2
+      }
+    }
+  }
+}
